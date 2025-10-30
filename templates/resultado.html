@@ -6,15 +6,17 @@
     <h4 class="alert-heading">Nombre del alimento:</h4>
     <p class="fs-5">{{ alimento }}</p>
     <h4 class="alert-heading">Grasas:</h4>
-    <p class="fs-5">{{ grasas }}</p>
+    <p class="fs-5">{{ grasas }} g → {{ calorias_grasas|round(2) }} kcal</p>
     <h4 class="alert-heading">Proteínas:</h4>
-    <p class="fs-5 mb-0">{{ proteinas }}</p>
-    <h4 class="alert-heading">Carbohídratos:</h4>
-    <p class="fs-5 mb-0">{{ carbohidratos }}</p>
+    <p class="fs-5">{{ proteinas }} g → {{ calorias_proteinas|round(2) }} kcal</p>
+    <h4 class="alert-heading">Carbohidratos:</h4>
+    <p class="fs-5">{{ carbohidratos }} g → {{ calorias_carbohidratos|round(2) }} kcal</p>
+    <hr>
+    <h3 class="text-center">Total de calorías: <strong>{{ calorias_totales|round(2) }} kcal</strong></h3>
 </div>
 <div class="d-grid">
     <a href="{{ url_for('formulario') }}" class="btn btn-secondary">
-    Volver a clasificar
+        Volver al formulario
     </a>
 </div>
 {% endblock %}
